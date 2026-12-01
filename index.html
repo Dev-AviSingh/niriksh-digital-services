@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Niriksh Digital Services offers website development with SEO, custom application development, Google Sheets and Excel automation, email automation, and website revamps.">
+  <meta name="keywords" content="website development, SEO optimisation, application development, Google Sheets automation, Excel automation, email automation, website revamp, digital services">
+  <meta name="author" content="Niriksh Digital Services">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#17264f">
+  <title>Niriksh Digital Services | Website Development & Business Automation</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph: social sharing metadata. Add an absolute og:image URL and canonical URL after publishing on your domain. -->
+  <link rel="canonical" href="https://Dev-AviSingh.github.io/niriksh-digital-services/">
+
+  <meta property="og:image" content="https://Dev-AviSingh.github.io/niriksh-digital-services/og-image.png">
+  <meta property="og:url" content="https://Dev-AviSingh.github.io/niriksh-digital-services/">
+
+  <meta name="twitter:image" content="https://Dev-AviSingh.github.io/niriksh-digital-services/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Niriksh Digital Services">
+  <meta property="og:title" content="Niriksh Digital Services | Digital solutions that work">
+  <meta property="og:description" content="Websites, applications, spreadsheet automation, email workflows and website improvements — with end-to-end support.">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Niriksh Digital Services | Digital solutions that work">
+  <meta name="twitter:description" content="Websites, applications, spreadsheet automation, email workflows and website improvements — with end-to-end support.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Niriksh Digital Services",
+    "description": "Website development with SEO, application development, spreadsheet automation, email automation, and website revamp services.",
+    "email": "avanishkumarsingh177@gmail.com",
+    "telephone": "+91-73878-48059",
+    "priceRange": "Contact for a quote",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Digital Services",
+      "itemListElement": [
+        {"@type":"OfferCatalog","name":"Website development with SEO optimisation and end-to-end support"},
+        {"@type":"OfferCatalog","name":"Application development with end-to-end support"},
+        {"@type":"OfferCatalog","name":"Google Sheets and Microsoft Excel automation and setup"},
+        {"@type":"OfferCatalog","name":"Email automation setup"},
+        {"@type":"OfferCatalog","name":"Existing website revamp and cost reduction"}
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #647087;
+      --blue: #3157d5;
+      --blue-dark: #2444b4;
+      --pale: #eef2ff;
+      --line: #e5e9f2;
+      --paper: #ffffff;
+      --bg: #f4f6fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(49,87,213,.10), transparent 28rem),
+        radial-gradient(circle at 90% 92%, rgba(25,166,150,.08), transparent 25rem),
+        var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .page { width: min(100%, 960px); }
+    .card {
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid rgba(220,226,239,.9);
+      border-radius: 24px;
+      box-shadow: 0 24px 70px rgba(25, 39, 75, .10);
+    }
+    .hero {
+      position: relative;
+      padding: 38px 48px 42px;
+      color: white;
+      background: linear-gradient(120deg, #17264f 0%, #263f91 58%, #3157d5 100%);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 310px; height: 310px;
+      right: -85px; top: -170px;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 50%;
+      box-shadow: 0 0 0 34px rgba(255,255,255,.035), 0 0 0 70px rgba(255,255,255,.025);
+      pointer-events: none;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+    .logo { width: 54px; height: 54px; flex: 0 0 54px; }
+    .brand-name { font-size: 19px; font-weight: 750; letter-spacing: -.3px; }
+    .brand-sub { margin-top: 4px; color: rgba(255,255,255,.88); font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+    .eyebrow {
+      margin: 43px 0 12px;
+      color: #e0e7ff;
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 650px;
+      margin: 0;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+    }
+    .intro {
+      max-width: 580px;
+      margin: 17px 0 0;
+      color: #f1f4ff;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    .content { padding: 38px 48px 42px; }
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 21px;
+    }
+    h2 { margin: 0; font-size: 24px; letter-spacing: -.5px; }
+    .section-note { color: #526078; font-size: 14px; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .service {
+      display: flex;
+      gap: 15px;
+      min-height: 126px;
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: #fff;
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .service:hover {
+      transform: translateY(-2px);
+      border-color: #c8d3ff;
+      box-shadow: 0 10px 24px rgba(35,59,130,.07);
+    }
+    .service:last-child { grid-column: 1 / -1; }
+    .number {
+      display: grid;
+      place-items: center;
+      width: 36px; height: 36px;
+      flex: 0 0 36px;
+      border-radius: 11px;
+      color: var(--blue);
+      background: var(--pale);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .service h3 { margin: 1px 0 8px; font-size: 17px; line-height: 1.35; letter-spacing: -.2px; }
+    .service p { margin: 0; color: #4e5b70; font-size: 15px; line-height: 1.7; }
+    .bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 30px;
+      padding: 23px 25px;
+      border-radius: 16px;
+      background: #f5f7ff;
+      border: 1px solid #e6eaff;
+    }
+    .bottom h2 { font-size: 21px; }
+    .bottom p { margin: 7px 0 0; color: #4e5b70; font-size: 15px; line-height: 1.6; }
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 260px;
+    }
+    .contact a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .contact a:hover { color: var(--blue); }
+    .contact svg { width: 17px; height: 17px; color: var(--blue); flex: 0 0 17px; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 48px;
+      color: #5f6b80;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      body { padding: 14px 10px; }
+      .card { border-radius: 18px; }
+      .hero { padding: 27px 24px 32px; }
+      .eyebrow { margin-top: 35px; font-size: 12px; line-height: 1.5; }
+      h1 { letter-spacing: -1.3px; }
+      .intro { font-size: 16px; }
+      .brand-name { font-size: 17px; }
+      .service { padding: 18px; }
+      .service h3 { font-size: 17px; }
+      .service p { font-size: 15px; }
+      .content { padding: 29px 22px 26px; }
+      .services { grid-template-columns: 1fr; }
+      .service:last-child { grid-column: auto; }
+      .bottom { align-items: flex-start; flex-direction: column; padding: 20px; }
+      .contact { min-width: 0; width: 100%; }
+      footer { padding: 16px 22px; flex-direction: column; gap: 6px; }
+      .section-note { display: none; }
+    }
+    @media print {
+      body { padding: 0; background: white; }
+      .card { box-shadow: none; border: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <header class="hero">
+        <div class="brand">
+          <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Niriksh Digital Services logo">
+            <rect x="2" y="2" width="60" height="60" rx="17" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".35"/>
+            <path d="M17 45V19h6l18 17V19h6v26h-6L23 28v17z" fill="#fff"/>
+            <path d="M47 13h5v5h-5z" fill="#8de5d4"/>
+          </svg>
+          <!-- <img class="logo" width="60" height="60" src="/favicon.svg" /> -->
+          <div>
+            <div class="brand-name">Niriksh Digital Services</div>
+            <div class="brand-sub">Digital solutions & support</div>
+          </div>
+        </div>
+        <p class="eyebrow">Practical technology for growing businesses</p>
+        <h1>Make your business work smarter.</h1>
+        <p class="intro">From building your digital presence to simplifying everyday operations, get reliable development and automation support in one place.</p>
+      </header>
+
+      <section class="content">
+        <div class="section-heading">
+          <h2>Services</h2>
+          <span class="section-note">Built around your business needs</span>
+        </div>
+
+        <div class="services">
+          <section class="service">
+            <div class="number">01</div>
+            <div>
+              <h3>Website Development</h3>
+              <p>Professional, responsive websites with SEO optimisation and end-to-end support from setup to launch.</p>
+            </div>
+          </section>
+
+          <section class="service">
+            <div class="number">02</div>
+            <div>
+              <h3>Application Development</h3>
+              <p>Custom applications designed around your workflows, with development, deployment and ongoing support.</p>
+            </div>
+          </section>
+
+          <section class="service">
+            <div class="number">03</div>
+            <div>
+              <h3>Google Sheets & Microsoft Excel</h3>
+              <p>Spreadsheet setup, workflow automation, reporting and process improvements that reduce manual work.</p>
+            </div>
+          </section>
+
+          <section class="service">
+            <div class="number">04</div>
+            <div>
+              <h3>Email Automation Setup</h3>
+              <p>Automated email workflows, notifications and follow-ups to make routine communication easier.</p>
+            </div>
+          </section>
+
+          <section class="service">
+            <div class="number">05</div>
+            <div>
+              <h3>Website Revamp & Cost Reduction</h3>
+              <p>Improve an existing website's design, performance and maintainability, or find ways to reduce ongoing website costs.</p>
+            </div>
+          </section>
+        </div>
+
+        <section class="bottom">
+          <div>
+            <h2>Have a project in mind?</h2>
+            <p>Let's discuss what you need and how we can make it happen.</p>
+          </div>
+          <div class="contact">
+            <a href="mailto:avanishkumarsingh177@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              avanishkumarsingh177@gmail.com
+            </a>
+            <a href="tel:+917387848059">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+              +91 73878 48059
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <footer>
+        <span>© 2026 Niriksh Digital Services</span>
+        <span>Thoughtful digital solutions. Dependable support.</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
